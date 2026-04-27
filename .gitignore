@@ -1,0 +1,48 @@
+### Python ###
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+### Virtual Environments (가상환경) ###
+# FastAPI 개발 시 사용하는 venv 환경
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+### PyCharm (JetBrains IDE) ###
+.idea/
+
+### FastAPI / Environment Variables ###
+# API 키나 DB 비밀번호가 들어있는 환경변수 파일
+.env
+.flaskenv
+
+### Databases ###
+# 로컬 테스트용 SQLite DB 파일 등
+*.sqlite3
+*.db
+
+### OS ###
+.DS_Store
+Thumbs.db

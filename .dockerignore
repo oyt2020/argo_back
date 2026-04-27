@@ -1,0 +1,10 @@
+# backend/.dockerignore
+.venv
+__pycache__
+*.pyc
+*.pt
+*.zip
+*.log
+.git
+.idea
+.vscode
